@@ -499,6 +499,6 @@
     "2026-04-09T14:30:00+02:00::USD::unemployment claims"
   ],
   "sent_releases": {},
-  "source_failures": 0,
+  "source_failures": 1,
   "last_source_alert": null
 }
